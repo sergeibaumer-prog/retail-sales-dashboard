@@ -1,0 +1,11 @@
+-- Retail Sales Dashboard | synthetic FY2025 data | table name: Orders
+
+Net Revenue = SUM('Orders'[Net Revenue EUR])
+Gross Profit = SUM('Orders'[Gross Profit EUR])
+Cost of Goods Sold = SUM('Orders'[COGS EUR])
+Gross Margin % = DIVIDE([Gross Profit], [Net Revenue])
+Valid Orders = DISTINCTCOUNT('Orders'[Order ID])
+Units Sold = SUM('Orders'[Units])
+Average Order Value = DIVIDE([Net Revenue], [Valid Orders])
+Revenue per Unit = DIVIDE([Net Revenue], [Units Sold])
+Revenue Share % = DIVIDE([Net Revenue], CALCULATE([Net Revenue], ALL('Orders'[Region])))
