@@ -1,0 +1,249 @@
+Order ID,Order Date,Order Month,Region,Channel,Product,Category,Units,Unit Price EUR,Unit Cost EUR,Discount Pct,Gross Sales EUR,Net Revenue EUR,COGS EUR,Gross Profit EUR
+ORD-1001,2025-01-20,2025-01,West,Online,Monitor Stand,Home Office,4,42.0,21.0,0.1,168.0,151.2,84.0,67.2
+ORD-1002,2025-01-11,2025-01,North,Wholesale,Notebook Pack,Stationery,3,14.5,5.4,0.0,43.5,43.5,16.2,27.3
+ORD-1003,2025-01-24,2025-01,South,Online,Wireless Keyboard,Electronics,1,65.0,32.0,0.0,65.0,65.0,32.0,33.0
+ORD-1004,2025-01-01,2025-01,North,Wholesale,Ergonomic Mouse,Electronics,2,29.0,14.5,0.0,58.0,58.0,29.0,29.0
+ORD-1005,2025-01-01,2025-01,West,Online,Wireless Keyboard,Electronics,9,65.0,32.0,0.1,585.0,526.5,288.0,238.5
+ORD-1006,2025-01-19,2025-01,East,Wholesale,Monitor Stand,Home Office,3,42.0,21.0,0.05,126.0,119.7,63.0,56.7
+ORD-1007,2025-01-27,2025-01,South,Online,Ergonomic Mouse,Electronics,9,29.0,14.5,0.1,261.0,234.9,130.5,104.4
+ORD-1008,2025-01-28,2025-01,West,Online,USB-C Hub,Electronics,5,49.9,26.0,0.1,249.5,224.55,130.0,94.55
+ORD-1009,2025-01-11,2025-01,West,Online,Desk Lamp,Home Office,5,36.0,18.0,0.0,180.0,180.0,90.0,90.0
+ORD-1010,2025-01-02,2025-01,South,Online,Cable Organizer,Accessories,8,12.9,6.1,0.05,103.2,98.04,48.8,49.24
+ORD-1011,2025-01-12,2025-01,West,Online,Desk Lamp,Home Office,5,36.0,18.0,0.1,180.0,162.0,90.0,72.0
+ORD-1012,2025-01-21,2025-01,East,Online,Cable Organizer,Accessories,8,12.9,6.1,0.1,103.2,92.88,48.8,44.08
+ORD-1013,2025-01-05,2025-01,East,Online,Cable Organizer,Accessories,5,12.9,6.1,0.15,64.5,54.825,30.5,24.325
+ORD-1014,2025-01-13,2025-01,West,Online,Ergonomic Mouse,Electronics,4,29.0,14.5,0.0,116.0,116.0,58.0,58.0
+ORD-1015,2025-01-10,2025-01,West,Online,USB-C Hub,Electronics,5,49.9,26.0,0.0,249.5,249.5,130.0,119.5
+ORD-1016,2025-01-28,2025-01,East,Retail,Gel Pen Set,Stationery,2,9.5,3.2,0.0,19.0,19.0,6.4,12.6
+ORD-1017,2025-01-16,2025-01,North,Retail,Ergonomic Mouse,Electronics,8,29.0,14.5,0.1,232.0,208.8,116.0,92.8
+ORD-1018,2025-01-20,2025-01,North,Online,USB-C Hub,Electronics,4,49.9,26.0,0.05,199.6,189.62,104.0,85.62
+ORD-1019,2025-01-27,2025-01,East,Wholesale,Desk Lamp,Home Office,3,36.0,18.0,0.0,108.0,108.0,54.0,54.0
+ORD-1020,2025-01-05,2025-01,North,Online,Wireless Keyboard,Electronics,1,65.0,32.0,0.0,65.0,65.0,32.0,33.0
+ORD-1021,2025-02-09,2025-02,South,Online,Notebook Pack,Stationery,8,14.5,5.4,0.0,116.0,116.0,43.2,72.8
+ORD-1022,2025-02-21,2025-02,East,Retail,USB-C Hub,Electronics,5,49.9,26.0,0.0,249.5,249.5,130.0,119.5
+ORD-1023,2025-02-19,2025-02,West,Retail,Desk Lamp,Home Office,3,36.0,18.0,0.0,108.0,108.0,54.0,54.0
+ORD-1024,2025-02-22,2025-02,North,Online,Desk Lamp,Home Office,4,36.0,18.0,0.0,144.0,144.0,72.0,72.0
+ORD-1025,2025-02-08,2025-02,East,Wholesale,Monitor Stand,Home Office,2,42.0,21.0,0.05,84.0,79.8,42.0,37.8
+ORD-1026,2025-02-09,2025-02,East,Wholesale,Gel Pen Set,Stationery,1,9.5,3.2,0.1,9.5,8.55,3.2,5.35
+ORD-1027,2025-02-01,2025-02,West,Online,Notebook Pack,Stationery,7,14.5,5.4,0.0,101.5,101.5,37.8,63.7
+ORD-1028,2025-02-10,2025-02,North,Online,Desk Lamp,Home Office,2,36.0,18.0,0.0,72.0,72.0,36.0,36.0
+ORD-1029,2025-02-14,2025-02,West,Retail,USB-C Hub,Electronics,1,49.9,26.0,0.0,49.9,49.9,26.0,23.9
+ORD-1030,2025-02-05,2025-02,South,Wholesale,Cable Organizer,Accessories,8,12.9,6.1,0.0,103.2,103.2,48.8,54.4
+ORD-1031,2025-02-22,2025-02,West,Online,Notebook Pack,Stationery,1,14.5,5.4,0.0,14.5,14.5,5.4,9.1
+ORD-1032,2025-02-28,2025-02,South,Wholesale,Ergonomic Mouse,Electronics,1,29.0,14.5,0.15,29.0,24.65,14.5,10.15
+ORD-1033,2025-02-22,2025-02,East,Retail,Gel Pen Set,Stationery,3,9.5,3.2,0.0,28.5,28.5,9.6,18.9
+ORD-1034,2025-02-14,2025-02,South,Retail,Gel Pen Set,Stationery,8,9.5,3.2,0.0,76.0,76.0,25.6,50.4
+ORD-1035,2025-02-15,2025-02,East,Wholesale,Monitor Stand,Home Office,5,42.0,21.0,0.05,210.0,199.5,105.0,94.5
+ORD-1036,2025-02-03,2025-02,East,Wholesale,Cable Organizer,Accessories,8,12.9,6.1,0.0,103.2,103.2,48.8,54.4
+ORD-1037,2025-02-14,2025-02,East,Online,Ergonomic Mouse,Electronics,5,29.0,14.5,0.0,145.0,145.0,72.5,72.5
+ORD-1038,2025-02-10,2025-02,North,Retail,Desk Lamp,Home Office,9,36.0,18.0,0.1,324.0,291.6,162.0,129.6
+ORD-1039,2025-02-16,2025-02,North,Wholesale,Ergonomic Mouse,Electronics,9,29.0,14.5,0.0,261.0,261.0,130.5,130.5
+ORD-1040,2025-02-28,2025-02,South,Online,USB-C Hub,Electronics,9,49.9,26.0,0.0,449.1,449.1,234.0,215.1
+ORD-1041,2025-03-26,2025-03,West,Online,Gel Pen Set,Stationery,1,9.5,3.2,0.1,9.5,8.55,3.2,5.35
+ORD-1042,2025-03-21,2025-03,South,Online,Notebook Pack,Stationery,5,14.5,5.4,0.1,72.5,65.25,27.0,38.25
+ORD-1043,2025-03-11,2025-03,East,Online,Ergonomic Mouse,Electronics,8,29.0,14.5,0.0,232.0,232.0,116.0,116.0
+ORD-1044,2025-03-15,2025-03,North,Online,Cable Organizer,Accessories,3,12.9,6.1,0.15,38.7,32.895,18.3,14.595
+ORD-1045,2025-03-09,2025-03,West,Online,Notebook Pack,Stationery,2,14.5,5.4,0.0,29.0,29.0,10.8,18.2
+ORD-1046,2025-03-02,2025-03,West,Wholesale,Cable Organizer,Accessories,6,12.9,6.1,0.0,77.4,77.4,36.6,40.8
+ORD-1047,2025-03-02,2025-03,West,Online,Desk Lamp,Home Office,5,36.0,18.0,0.0,180.0,180.0,90.0,90.0
+ORD-1048,2025-03-21,2025-03,East,Online,Desk Lamp,Home Office,3,36.0,18.0,0.1,108.0,97.2,54.0,43.2
+ORD-1049,2025-03-11,2025-03,East,Online,Notebook Pack,Stationery,8,14.5,5.4,0.0,116.0,116.0,43.2,72.8
+ORD-1050,2025-03-01,2025-03,North,Online,Desk Lamp,Home Office,8,36.0,18.0,0.1,288.0,259.2,144.0,115.2
+ORD-1051,2025-03-15,2025-03,North,Retail,Gel Pen Set,Stationery,6,9.5,3.2,0.1,57.0,51.3,19.2,32.1
+ORD-1052,2025-03-17,2025-03,West,Wholesale,Desk Lamp,Home Office,9,36.0,18.0,0.05,324.0,307.8,162.0,145.8
+ORD-1053,2025-03-06,2025-03,North,Retail,Desk Lamp,Home Office,6,36.0,18.0,0.05,216.0,205.2,108.0,97.2
+ORD-1054,2025-03-18,2025-03,North,Online,Gel Pen Set,Stationery,1,9.5,3.2,0.1,9.5,8.55,3.2,5.35
+ORD-1055,2025-03-26,2025-03,East,Wholesale,Wireless Keyboard,Electronics,5,65.0,32.0,0.0,325.0,325.0,160.0,165.0
+ORD-1056,2025-03-08,2025-03,West,Retail,Wireless Keyboard,Electronics,3,65.0,32.0,0.0,195.0,195.0,96.0,99.0
+ORD-1057,2025-03-19,2025-03,South,Online,Desk Lamp,Home Office,2,36.0,18.0,0.0,72.0,72.0,36.0,36.0
+ORD-1058,2025-03-19,2025-03,South,Online,Monitor Stand,Home Office,4,42.0,21.0,0.05,168.0,159.6,84.0,75.6
+ORD-1059,2025-03-16,2025-03,North,Online,Wireless Keyboard,Electronics,4,65.0,32.0,0.0,260.0,260.0,128.0,132.0
+ORD-1060,2025-03-20,2025-03,East,Online,Desk Lamp,Home Office,6,36.0,18.0,0.05,216.0,205.2,108.0,97.2
+ORD-1061,2025-04-14,2025-04,North,Retail,Wireless Keyboard,Electronics,3,65.0,32.0,0.0,195.0,195.0,96.0,99.0
+ORD-1062,2025-04-02,2025-04,East,Wholesale,Ergonomic Mouse,Electronics,4,29.0,14.5,0.15,116.0,98.6,58.0,40.6
+ORD-1063,2025-04-26,2025-04,East,Retail,Gel Pen Set,Stationery,7,9.5,3.2,0.05,66.5,63.175,22.4,40.775
+ORD-1064,2025-04-05,2025-04,West,Online,Monitor Stand,Home Office,5,42.0,21.0,0.1,210.0,189.0,105.0,84.0
+ORD-1065,2025-04-02,2025-04,East,Online,Gel Pen Set,Stationery,2,9.5,3.2,0.1,19.0,17.1,6.4,10.7
+ORD-1066,2025-04-23,2025-04,South,Online,Notebook Pack,Stationery,1,14.5,5.4,0.0,14.5,14.5,5.4,9.1
+ORD-1067,2025-04-14,2025-04,West,Retail,Gel Pen Set,Stationery,4,9.5,3.2,0.0,38.0,38.0,12.8,25.2
+ORD-1068,2025-04-10,2025-04,North,Online,Ergonomic Mouse,Electronics,5,29.0,14.5,0.05,145.0,137.75,72.5,65.25
+ORD-1069,2025-04-19,2025-04,West,Wholesale,Notebook Pack,Stationery,1,14.5,5.4,0.05,14.5,13.775,5.4,8.375
+ORD-1070,2025-04-08,2025-04,East,Online,USB-C Hub,Electronics,3,49.9,26.0,0.1,149.7,134.73,78.0,56.73
+ORD-1071,2025-04-24,2025-04,West,Online,Wireless Keyboard,Electronics,3,65.0,32.0,0.05,195.0,185.25,96.0,89.25
+ORD-1072,2025-04-10,2025-04,North,Wholesale,Wireless Keyboard,Electronics,8,65.0,32.0,0.05,520.0,494.0,256.0,238.0
+ORD-1073,2025-04-11,2025-04,North,Retail,Cable Organizer,Accessories,8,12.9,6.1,0.0,103.2,103.2,48.8,54.4
+ORD-1074,2025-04-27,2025-04,East,Online,Notebook Pack,Stationery,9,14.5,5.4,0.05,130.5,123.975,48.6,75.375
+ORD-1075,2025-04-05,2025-04,West,Retail,Gel Pen Set,Stationery,8,9.5,3.2,0.05,76.0,72.2,25.6,46.6
+ORD-1076,2025-04-18,2025-04,East,Online,Ergonomic Mouse,Electronics,3,29.0,14.5,0.05,87.0,82.65,43.5,39.15
+ORD-1077,2025-04-10,2025-04,North,Retail,Desk Lamp,Home Office,2,36.0,18.0,0.05,72.0,68.4,36.0,32.4
+ORD-1078,2025-04-04,2025-04,West,Online,Wireless Keyboard,Electronics,7,65.0,32.0,0.0,455.0,455.0,224.0,231.0
+ORD-1079,2025-04-14,2025-04,West,Online,Desk Lamp,Home Office,3,36.0,18.0,0.05,108.0,102.6,54.0,48.6
+ORD-1080,2025-04-06,2025-04,South,Retail,Desk Lamp,Home Office,3,36.0,18.0,0.1,108.0,97.2,54.0,43.2
+ORD-1081,2025-05-17,2025-05,South,Retail,Wireless Keyboard,Electronics,8,65.0,32.0,0.0,520.0,520.0,256.0,264.0
+ORD-1082,2025-05-17,2025-05,East,Wholesale,Desk Lamp,Home Office,7,36.0,18.0,0.0,252.0,252.0,126.0,126.0
+ORD-1083,2025-05-26,2025-05,South,Online,Gel Pen Set,Stationery,4,9.5,3.2,0.0,38.0,38.0,12.8,25.2
+ORD-1084,2025-05-04,2025-05,West,Retail,Cable Organizer,Accessories,6,12.9,6.1,0.0,77.4,77.4,36.6,40.8
+ORD-1085,2025-05-22,2025-05,South,Retail,Gel Pen Set,Stationery,7,9.5,3.2,0.0,66.5,66.5,22.4,44.1
+ORD-1086,2025-05-04,2025-05,North,Retail,Ergonomic Mouse,Electronics,2,29.0,14.5,0.05,58.0,55.1,29.0,26.1
+ORD-1087,2025-05-07,2025-05,East,Retail,Wireless Keyboard,Electronics,3,65.0,32.0,0.0,195.0,195.0,96.0,99.0
+ORD-1088,2025-05-10,2025-05,South,Online,Desk Lamp,Home Office,6,36.0,18.0,0.05,216.0,205.2,108.0,97.2
+ORD-1089,2025-05-13,2025-05,North,Retail,Cable Organizer,Accessories,8,12.9,6.1,0.1,103.2,92.88,48.8,44.08
+ORD-1090,2025-05-16,2025-05,South,Wholesale,Ergonomic Mouse,Electronics,5,29.0,14.5,0.05,145.0,137.75,72.5,65.25
+ORD-1091,2025-05-25,2025-05,East,Retail,Gel Pen Set,Stationery,9,9.5,3.2,0.0,85.5,85.5,28.8,56.7
+ORD-1092,2025-05-10,2025-05,West,Online,Cable Organizer,Accessories,7,12.9,6.1,0.05,90.3,85.785,42.7,43.085
+ORD-1093,2025-05-09,2025-05,West,Online,Ergonomic Mouse,Electronics,9,29.0,14.5,0.05,261.0,247.95,130.5,117.45
+ORD-1094,2025-05-16,2025-05,West,Online,Cable Organizer,Accessories,5,12.9,6.1,0.15,64.5,54.825,30.5,24.325
+ORD-1095,2025-05-16,2025-05,East,Online,Monitor Stand,Home Office,1,42.0,21.0,0.0,42.0,42.0,21.0,21.0
+ORD-1096,2025-05-26,2025-05,West,Online,Cable Organizer,Accessories,4,12.9,6.1,0.1,51.6,46.44,24.4,22.04
+ORD-1097,2025-05-19,2025-05,South,Wholesale,Monitor Stand,Home Office,7,42.0,21.0,0.0,294.0,294.0,147.0,147.0
+ORD-1098,2025-05-25,2025-05,West,Retail,Cable Organizer,Accessories,9,12.9,6.1,0.1,116.1,104.49,54.9,49.59
+ORD-1099,2025-05-23,2025-05,West,Online,Monitor Stand,Home Office,8,42.0,21.0,0.0,336.0,336.0,168.0,168.0
+ORD-1100,2025-05-23,2025-05,North,Online,Gel Pen Set,Stationery,7,9.5,3.2,0.0,66.5,66.5,22.4,44.1
+ORD-1101,2025-06-16,2025-06,West,Online,Gel Pen Set,Stationery,2,9.5,3.2,0.05,19.0,18.05,6.4,11.65
+ORD-1102,2025-06-08,2025-06,North,Online,Cable Organizer,Accessories,5,12.9,6.1,0.1,64.5,58.05,30.5,27.55
+ORD-1103,2025-06-14,2025-06,East,Retail,Desk Lamp,Home Office,4,36.0,18.0,0.0,144.0,144.0,72.0,72.0
+ORD-1104,2025-06-08,2025-06,South,Online,Desk Lamp,Home Office,5,36.0,18.0,0.15,180.0,153.0,90.0,63.0
+ORD-1105,2025-06-03,2025-06,North,Online,Monitor Stand,Home Office,8,42.0,21.0,0.1,336.0,302.4,168.0,134.4
+ORD-1106,2025-06-06,2025-06,West,Online,Monitor Stand,Home Office,6,42.0,21.0,0.0,252.0,252.0,126.0,126.0
+ORD-1107,2025-06-12,2025-06,West,Retail,Notebook Pack,Stationery,7,14.5,5.4,0.05,101.5,96.425,37.8,58.625
+ORD-1108,2025-06-24,2025-06,East,Wholesale,USB-C Hub,Electronics,3,49.9,26.0,0.1,149.7,134.73,78.0,56.73
+ORD-1109,2025-06-20,2025-06,East,Online,Cable Organizer,Accessories,9,12.9,6.1,0.0,116.1,116.1,54.9,61.2
+ORD-1110,2025-06-22,2025-06,South,Online,Monitor Stand,Home Office,4,42.0,21.0,0.05,168.0,159.6,84.0,75.6
+ORD-1111,2025-06-09,2025-06,North,Retail,Gel Pen Set,Stationery,2,9.5,3.2,0.05,19.0,18.05,6.4,11.65
+ORD-1112,2025-06-17,2025-06,West,Online,Monitor Stand,Home Office,9,42.0,21.0,0.0,378.0,378.0,189.0,189.0
+ORD-1113,2025-06-09,2025-06,West,Online,Gel Pen Set,Stationery,2,9.5,3.2,0.0,19.0,19.0,6.4,12.6
+ORD-1114,2025-06-08,2025-06,East,Retail,Desk Lamp,Home Office,8,36.0,18.0,0.0,288.0,288.0,144.0,144.0
+ORD-1115,2025-06-11,2025-06,West,Retail,Desk Lamp,Home Office,7,36.0,18.0,0.0,252.0,252.0,126.0,126.0
+ORD-1116,2025-06-24,2025-06,East,Retail,Monitor Stand,Home Office,8,42.0,21.0,0.0,336.0,336.0,168.0,168.0
+ORD-1117,2025-06-01,2025-06,West,Wholesale,Wireless Keyboard,Electronics,7,65.0,32.0,0.05,455.0,432.25,224.0,208.25
+ORD-1118,2025-06-14,2025-06,West,Retail,Monitor Stand,Home Office,8,42.0,21.0,0.0,336.0,336.0,168.0,168.0
+ORD-1119,2025-06-16,2025-06,North,Retail,Gel Pen Set,Stationery,5,9.5,3.2,0.0,47.5,47.5,16.0,31.5
+ORD-1120,2025-06-06,2025-06,South,Wholesale,Wireless Keyboard,Electronics,1,65.0,32.0,0.1,65.0,58.5,32.0,26.5
+ORD-1121,2025-07-21,2025-07,North,Online,Notebook Pack,Stationery,8,14.5,5.4,0.0,116.0,116.0,43.2,72.8
+ORD-1122,2025-07-18,2025-07,East,Retail,USB-C Hub,Electronics,3,49.9,26.0,0.05,149.7,142.215,78.0,64.215
+ORD-1123,2025-07-22,2025-07,North,Retail,USB-C Hub,Electronics,2,49.9,26.0,0.0,99.8,99.8,52.0,47.8
+ORD-1124,2025-07-01,2025-07,South,Online,Gel Pen Set,Stationery,8,9.5,3.2,0.05,76.0,72.2,25.6,46.6
+ORD-1125,2025-07-25,2025-07,West,Retail,Gel Pen Set,Stationery,1,9.5,3.2,0.1,9.5,8.55,3.2,5.35
+ORD-1126,2025-07-18,2025-07,East,Online,Notebook Pack,Stationery,6,14.5,5.4,0.0,87.0,87.0,32.4,54.6
+ORD-1127,2025-07-19,2025-07,West,Online,USB-C Hub,Electronics,7,49.9,26.0,0.1,349.3,314.37,182.0,132.37
+ORD-1128,2025-07-09,2025-07,East,Retail,USB-C Hub,Electronics,9,49.9,26.0,0.1,449.1,404.19,234.0,170.19
+ORD-1129,2025-07-21,2025-07,South,Retail,Desk Lamp,Home Office,1,36.0,18.0,0.1,36.0,32.4,18.0,14.4
+ORD-1130,2025-07-12,2025-07,South,Wholesale,Ergonomic Mouse,Electronics,3,29.0,14.5,0.05,87.0,82.65,43.5,39.15
+ORD-1131,2025-07-28,2025-07,North,Online,USB-C Hub,Electronics,9,49.9,26.0,0.05,449.1,426.645,234.0,192.645
+ORD-1132,2025-07-24,2025-07,East,Online,Notebook Pack,Stationery,9,14.5,5.4,0.05,130.5,123.975,48.6,75.375
+ORD-1133,2025-07-19,2025-07,East,Retail,Monitor Stand,Home Office,5,42.0,21.0,0.0,210.0,210.0,105.0,105.0
+ORD-1134,2025-07-15,2025-07,North,Online,Wireless Keyboard,Electronics,2,65.0,32.0,0.05,130.0,123.5,64.0,59.5
+ORD-1135,2025-07-23,2025-07,South,Retail,Gel Pen Set,Stationery,6,9.5,3.2,0.1,57.0,51.3,19.2,32.1
+ORD-1136,2025-07-05,2025-07,West,Online,Desk Lamp,Home Office,5,36.0,18.0,0.1,180.0,162.0,90.0,72.0
+ORD-1137,2025-07-09,2025-07,West,Online,USB-C Hub,Electronics,6,49.9,26.0,0.0,299.4,299.4,156.0,143.4
+ORD-1138,2025-07-07,2025-07,South,Online,Cable Organizer,Accessories,7,12.9,6.1,0.1,90.3,81.27,42.7,38.57
+ORD-1139,2025-07-24,2025-07,North,Retail,USB-C Hub,Electronics,9,49.9,26.0,0.05,449.1,426.645,234.0,192.645
+ORD-1140,2025-07-26,2025-07,North,Retail,Ergonomic Mouse,Electronics,9,29.0,14.5,0.1,261.0,234.9,130.5,104.4
+ORD-1141,2025-08-14,2025-08,North,Retail,Notebook Pack,Stationery,7,14.5,5.4,0.0,101.5,101.5,37.8,63.7
+ORD-1142,2025-08-06,2025-08,West,Online,Desk Lamp,Home Office,7,36.0,18.0,0.05,252.0,239.4,126.0,113.4
+ORD-1143,2025-08-10,2025-08,South,Online,Wireless Keyboard,Electronics,4,65.0,32.0,0.0,260.0,260.0,128.0,132.0
+ORD-1144,2025-08-02,2025-08,West,Wholesale,Gel Pen Set,Stationery,9,9.5,3.2,0.0,85.5,85.5,28.8,56.7
+ORD-1145,2025-08-17,2025-08,West,Retail,Notebook Pack,Stationery,8,14.5,5.4,0.0,116.0,116.0,43.2,72.8
+ORD-1146,2025-08-15,2025-08,North,Online,USB-C Hub,Electronics,5,49.9,26.0,0.0,249.5,249.5,130.0,119.5
+ORD-1147,2025-08-25,2025-08,West,Wholesale,Monitor Stand,Home Office,3,42.0,21.0,0.15,126.0,107.1,63.0,44.1
+ORD-1148,2025-08-21,2025-08,East,Wholesale,Notebook Pack,Stationery,5,14.5,5.4,0.0,72.5,72.5,27.0,45.5
+ORD-1149,2025-08-13,2025-08,North,Retail,Monitor Stand,Home Office,2,42.0,21.0,0.1,84.0,75.6,42.0,33.6
+ORD-1150,2025-08-07,2025-08,West,Retail,USB-C Hub,Electronics,4,49.9,26.0,0.0,199.6,199.6,104.0,95.6
+ORD-1151,2025-08-21,2025-08,North,Online,Cable Organizer,Accessories,2,12.9,6.1,0.15,25.8,21.93,12.2,9.73
+ORD-1152,2025-08-21,2025-08,West,Online,Ergonomic Mouse,Electronics,6,29.0,14.5,0.05,174.0,165.3,87.0,78.3
+ORD-1153,2025-08-06,2025-08,East,Online,USB-C Hub,Electronics,5,49.9,26.0,0.1,249.5,224.55,130.0,94.55
+ORD-1154,2025-08-07,2025-08,West,Online,Gel Pen Set,Stationery,1,9.5,3.2,0.0,9.5,9.5,3.2,6.3
+ORD-1155,2025-08-11,2025-08,West,Online,Cable Organizer,Accessories,2,12.9,6.1,0.15,25.8,21.93,12.2,9.73
+ORD-1156,2025-08-12,2025-08,North,Online,Desk Lamp,Home Office,3,36.0,18.0,0.05,108.0,102.6,54.0,48.6
+ORD-1157,2025-08-24,2025-08,North,Online,Wireless Keyboard,Electronics,8,65.0,32.0,0.0,520.0,520.0,256.0,264.0
+ORD-1158,2025-08-27,2025-08,South,Wholesale,Ergonomic Mouse,Electronics,5,29.0,14.5,0.0,145.0,145.0,72.5,72.5
+ORD-1159,2025-08-22,2025-08,South,Wholesale,USB-C Hub,Electronics,8,49.9,26.0,0.05,399.2,379.24,208.0,171.24
+ORD-1160,2025-08-15,2025-08,East,Wholesale,Ergonomic Mouse,Electronics,3,29.0,14.5,0.1,87.0,78.3,43.5,34.8
+ORD-1161,2025-09-03,2025-09,South,Online,Ergonomic Mouse,Electronics,8,29.0,14.5,0.0,232.0,232.0,116.0,116.0
+ORD-1162,2025-09-14,2025-09,East,Retail,Gel Pen Set,Stationery,6,9.5,3.2,0.0,57.0,57.0,19.2,37.8
+ORD-1163,2025-09-23,2025-09,West,Online,Ergonomic Mouse,Electronics,7,29.0,14.5,0.1,203.0,182.7,101.5,81.2
+ORD-1164,2025-09-23,2025-09,East,Online,Ergonomic Mouse,Electronics,1,29.0,14.5,0.0,29.0,29.0,14.5,14.5
+ORD-1165,2025-09-23,2025-09,South,Online,Monitor Stand,Home Office,5,42.0,21.0,0.05,210.0,199.5,105.0,94.5
+ORD-1166,2025-09-23,2025-09,North,Online,Desk Lamp,Home Office,4,36.0,18.0,0.0,144.0,144.0,72.0,72.0
+ORD-1167,2025-09-27,2025-09,East,Wholesale,Ergonomic Mouse,Electronics,6,29.0,14.5,0.05,174.0,165.3,87.0,78.3
+ORD-1168,2025-09-04,2025-09,East,Online,Desk Lamp,Home Office,2,36.0,18.0,0.15,72.0,61.2,36.0,25.2
+ORD-1169,2025-09-21,2025-09,North,Online,USB-C Hub,Electronics,9,49.9,26.0,0.0,449.1,449.1,234.0,215.1
+ORD-1170,2025-09-26,2025-09,East,Retail,Wireless Keyboard,Electronics,4,65.0,32.0,0.0,260.0,260.0,128.0,132.0
+ORD-1171,2025-09-20,2025-09,North,Online,USB-C Hub,Electronics,5,49.9,26.0,0.0,249.5,249.5,130.0,119.5
+ORD-1172,2025-09-16,2025-09,East,Retail,USB-C Hub,Electronics,8,49.9,26.0,0.05,399.2,379.24,208.0,171.24
+ORD-1173,2025-09-10,2025-09,East,Retail,USB-C Hub,Electronics,2,49.9,26.0,0.15,99.8,84.83,52.0,32.83
+ORD-1174,2025-09-12,2025-09,East,Retail,Cable Organizer,Accessories,6,12.9,6.1,0.0,77.4,77.4,36.6,40.8
+ORD-1175,2025-09-01,2025-09,South,Wholesale,Notebook Pack,Stationery,2,14.5,5.4,0.05,29.0,27.55,10.8,16.75
+ORD-1176,2025-09-11,2025-09,West,Retail,Ergonomic Mouse,Electronics,4,29.0,14.5,0.1,116.0,104.4,58.0,46.4
+ORD-1177,2025-09-01,2025-09,West,Retail,USB-C Hub,Electronics,3,49.9,26.0,0.0,149.7,149.7,78.0,71.7
+ORD-1178,2025-09-15,2025-09,South,Retail,Notebook Pack,Stationery,7,14.5,5.4,0.1,101.5,91.35,37.8,53.55
+ORD-1179,2025-09-27,2025-09,West,Online,Ergonomic Mouse,Electronics,3,29.0,14.5,0.0,87.0,87.0,43.5,43.5
+ORD-1180,2025-09-28,2025-09,North,Online,Cable Organizer,Accessories,4,12.9,6.1,0.05,51.6,49.02,24.4,24.62
+ORD-1181,2025-10-16,2025-10,North,Online,Desk Lamp,Home Office,8,36.0,18.0,0.0,288.0,288.0,144.0,144.0
+ORD-1182,2025-10-03,2025-10,East,Online,Wireless Keyboard,Electronics,7,65.0,32.0,0.0,455.0,455.0,224.0,231.0
+ORD-1183,2025-10-14,2025-10,South,Retail,Cable Organizer,Accessories,6,12.9,6.1,0.15,77.4,65.79,36.6,29.19
+ORD-1184,2025-10-26,2025-10,West,Retail,Monitor Stand,Home Office,7,42.0,21.0,0.15,294.0,249.9,147.0,102.9
+ORD-1185,2025-10-20,2025-10,West,Online,Monitor Stand,Home Office,6,42.0,21.0,0.05,252.0,239.4,126.0,113.4
+ORD-1186,2025-10-16,2025-10,West,Online,Desk Lamp,Home Office,1,36.0,18.0,0.0,36.0,36.0,18.0,18.0
+ORD-1187,2025-10-13,2025-10,East,Online,Monitor Stand,Home Office,4,42.0,21.0,0.1,168.0,151.2,84.0,67.2
+ORD-1188,2025-10-03,2025-10,East,Online,Wireless Keyboard,Electronics,1,65.0,32.0,0.0,65.0,65.0,32.0,33.0
+ORD-1189,2025-10-25,2025-10,West,Online,Cable Organizer,Accessories,1,12.9,6.1,0.1,12.9,11.61,6.1,5.51
+ORD-1190,2025-10-09,2025-10,West,Online,Desk Lamp,Home Office,1,36.0,18.0,0.05,36.0,34.2,18.0,16.2
+ORD-1191,2025-10-10,2025-10,North,Online,Wireless Keyboard,Electronics,4,65.0,32.0,0.1,260.0,234.0,128.0,106.0
+ORD-1192,2025-10-08,2025-10,South,Wholesale,Cable Organizer,Accessories,2,12.9,6.1,0.0,25.8,25.8,12.2,13.6
+ORD-1193,2025-10-26,2025-10,East,Online,Notebook Pack,Stationery,3,14.5,5.4,0.1,43.5,39.15,16.2,22.95
+ORD-1194,2025-10-24,2025-10,East,Online,Notebook Pack,Stationery,7,14.5,5.4,0.15,101.5,86.275,37.8,48.475
+ORD-1195,2025-10-21,2025-10,South,Wholesale,Cable Organizer,Accessories,9,12.9,6.1,0.1,116.1,104.49,54.9,49.59
+ORD-1196,2025-10-20,2025-10,North,Online,Desk Lamp,Home Office,4,36.0,18.0,0.1,144.0,129.6,72.0,57.6
+ORD-1197,2025-10-10,2025-10,West,Wholesale,Ergonomic Mouse,Electronics,7,29.0,14.5,0.05,203.0,192.85,101.5,91.35
+ORD-1198,2025-10-26,2025-10,South,Retail,Notebook Pack,Stationery,4,14.5,5.4,0.1,58.0,52.2,21.6,30.6
+ORD-1199,2025-10-09,2025-10,West,Online,Ergonomic Mouse,Electronics,1,29.0,14.5,0.0,29.0,29.0,14.5,14.5
+ORD-1200,2025-10-10,2025-10,West,Retail,Cable Organizer,Accessories,9,12.9,6.1,0.0,116.1,116.1,54.9,61.2
+ORD-1201,2025-11-20,2025-11,East,Online,Cable Organizer,Accessories,1,12.9,6.1,0.0,12.9,12.9,6.1,6.8
+ORD-1202,2025-11-27,2025-11,North,Online,Monitor Stand,Home Office,4,42.0,21.0,0.05,168.0,159.6,84.0,75.6
+ORD-1203,2025-11-07,2025-11,North,Wholesale,Wireless Keyboard,Electronics,4,65.0,32.0,0.0,260.0,260.0,128.0,132.0
+ORD-1204,2025-11-11,2025-11,North,Retail,Wireless Keyboard,Electronics,9,65.0,32.0,0.0,585.0,585.0,288.0,297.0
+ORD-1205,2025-11-05,2025-11,North,Retail,USB-C Hub,Electronics,8,49.9,26.0,0.0,399.2,399.2,208.0,191.2
+ORD-1206,2025-11-19,2025-11,North,Retail,Gel Pen Set,Stationery,4,9.5,3.2,0.05,38.0,36.1,12.8,23.3
+ORD-1207,2025-11-28,2025-11,North,Online,Wireless Keyboard,Electronics,7,65.0,32.0,0.05,455.0,432.25,224.0,208.25
+ORD-1208,2025-11-19,2025-11,North,Online,Ergonomic Mouse,Electronics,9,29.0,14.5,0.0,261.0,261.0,130.5,130.5
+ORD-1209,2025-11-15,2025-11,North,Retail,Gel Pen Set,Stationery,6,9.5,3.2,0.0,57.0,57.0,19.2,37.8
+ORD-1210,2025-11-14,2025-11,South,Wholesale,Gel Pen Set,Stationery,1,9.5,3.2,0.1,9.5,8.55,3.2,5.35
+ORD-1211,2025-11-02,2025-11,South,Retail,Monitor Stand,Home Office,3,42.0,21.0,0.1,126.0,113.4,63.0,50.4
+ORD-1212,2025-11-18,2025-11,West,Wholesale,USB-C Hub,Electronics,4,49.9,26.0,0.0,199.6,199.6,104.0,95.6
+ORD-1213,2025-11-05,2025-11,West,Online,USB-C Hub,Electronics,5,49.9,26.0,0.15,249.5,212.075,130.0,82.075
+ORD-1214,2025-11-08,2025-11,South,Retail,Gel Pen Set,Stationery,8,9.5,3.2,0.05,76.0,72.2,25.6,46.6
+ORD-1215,2025-11-22,2025-11,West,Online,Cable Organizer,Accessories,9,12.9,6.1,0.05,116.1,110.295,54.9,55.395
+ORD-1216,2025-11-28,2025-11,West,Online,Ergonomic Mouse,Electronics,7,29.0,14.5,0.0,203.0,203.0,101.5,101.5
+ORD-1217,2025-11-17,2025-11,South,Online,Wireless Keyboard,Electronics,2,65.0,32.0,0.1,130.0,117.0,64.0,53.0
+ORD-1218,2025-11-27,2025-11,South,Wholesale,Monitor Stand,Home Office,3,42.0,21.0,0.0,126.0,126.0,63.0,63.0
+ORD-1219,2025-11-01,2025-11,East,Wholesale,USB-C Hub,Electronics,3,49.9,26.0,0.0,149.7,149.7,78.0,71.7
+ORD-1220,2025-11-03,2025-11,East,Online,Monitor Stand,Home Office,4,42.0,21.0,0.1,168.0,151.2,84.0,67.2
+ORD-1221,2025-11-09,2025-11,West,Retail,Cable Organizer,Accessories,4,12.9,6.1,0.1,51.6,46.44,24.4,22.04
+ORD-1222,2025-11-22,2025-11,West,Retail,Monitor Stand,Home Office,5,42.0,21.0,0.05,210.0,199.5,105.0,94.5
+ORD-1223,2025-11-24,2025-11,East,Online,Notebook Pack,Stationery,2,14.5,5.4,0.05,29.0,27.55,10.8,16.75
+ORD-1224,2025-11-24,2025-11,North,Online,Monitor Stand,Home Office,6,42.0,21.0,0.0,252.0,252.0,126.0,126.0
+ORD-1225,2025-12-26,2025-12,North,Online,Notebook Pack,Stationery,7,14.5,5.4,0.05,101.5,96.425,37.8,58.625
+ORD-1226,2025-12-02,2025-12,North,Retail,Wireless Keyboard,Electronics,2,65.0,32.0,0.0,130.0,130.0,64.0,66.0
+ORD-1227,2025-12-12,2025-12,East,Online,Monitor Stand,Home Office,4,42.0,21.0,0.0,168.0,168.0,84.0,84.0
+ORD-1228,2025-12-03,2025-12,South,Retail,Cable Organizer,Accessories,9,12.9,6.1,0.0,116.1,116.1,54.9,61.2
+ORD-1229,2025-12-14,2025-12,South,Online,Wireless Keyboard,Electronics,7,65.0,32.0,0.0,455.0,455.0,224.0,231.0
+ORD-1230,2025-12-13,2025-12,West,Online,Notebook Pack,Stationery,4,14.5,5.4,0.1,58.0,52.2,21.6,30.6
+ORD-1231,2025-12-24,2025-12,South,Retail,Monitor Stand,Home Office,8,42.0,21.0,0.15,336.0,285.6,168.0,117.6
+ORD-1232,2025-12-01,2025-12,North,Online,Desk Lamp,Home Office,5,36.0,18.0,0.1,180.0,162.0,90.0,72.0
+ORD-1233,2025-12-05,2025-12,North,Retail,Gel Pen Set,Stationery,1,9.5,3.2,0.0,9.5,9.5,3.2,6.3
+ORD-1234,2025-12-19,2025-12,South,Online,Wireless Keyboard,Electronics,5,65.0,32.0,0.0,325.0,325.0,160.0,165.0
+ORD-1235,2025-12-13,2025-12,East,Retail,Cable Organizer,Accessories,8,12.9,6.1,0.0,103.2,103.2,48.8,54.4
+ORD-1236,2025-12-04,2025-12,West,Wholesale,Gel Pen Set,Stationery,8,9.5,3.2,0.1,76.0,68.4,25.6,42.8
+ORD-1237,2025-12-28,2025-12,West,Online,Wireless Keyboard,Electronics,8,65.0,32.0,0.05,520.0,494.0,256.0,238.0
+ORD-1238,2025-12-02,2025-12,West,Retail,Desk Lamp,Home Office,2,36.0,18.0,0.1,72.0,64.8,36.0,28.8
+ORD-1239,2025-12-09,2025-12,South,Online,Ergonomic Mouse,Electronics,6,29.0,14.5,0.0,174.0,174.0,87.0,87.0
+ORD-1240,2025-12-14,2025-12,East,Online,Desk Lamp,Home Office,7,36.0,18.0,0.0,252.0,252.0,126.0,126.0
+ORD-1241,2025-12-10,2025-12,South,Retail,Ergonomic Mouse,Electronics,3,29.0,14.5,0.0,87.0,87.0,43.5,43.5
+ORD-1242,2025-12-28,2025-12,North,Online,Cable Organizer,Accessories,8,12.9,6.1,0.1,103.2,92.88,48.8,44.08
+ORD-1243,2025-12-01,2025-12,North,Online,Ergonomic Mouse,Electronics,8,29.0,14.5,0.0,232.0,232.0,116.0,116.0
+ORD-1244,2025-12-09,2025-12,North,Retail,USB-C Hub,Electronics,6,49.9,26.0,0.05,299.4,284.43,156.0,128.43
+ORD-1245,2025-12-15,2025-12,South,Retail,Notebook Pack,Stationery,7,14.5,5.4,0.0,101.5,101.5,37.8,63.7
+ORD-1246,2025-12-20,2025-12,South,Retail,USB-C Hub,Electronics,5,49.9,26.0,0.0,249.5,249.5,130.0,119.5
+ORD-1247,2025-12-03,2025-12,East,Wholesale,Notebook Pack,Stationery,4,14.5,5.4,0.0,58.0,58.0,21.6,36.4
+ORD-1248,2025-12-18,2025-12,South,Retail,Wireless Keyboard,Electronics,8,65.0,32.0,0.05,520.0,494.0,256.0,238.0
