@@ -1,0 +1,16 @@
+Order ID,Order Date,Issue Detail,Original Region,Original Product
+ORD-1008,2025-01-28,Duplicate ID,West,USB-C Hub
+ORD-1035,2025-02-15,Duplicate ID,East,Monitor Stand
+ORD-1091,2025-05-25,Duplicate ID,East,Gel Pen Set
+ORD-1158,2025-08-27,Duplicate ID,South,Ergonomic Mouse
+ORD-1220,2025-11-03,Duplicate ID,East,Monitor Stand
+ORD-2038,2025-01-27,Missing region,,Desk Lamp
+ORD-2107,2025-05-10,Missing region,,Desk Lamp
+ORD-2150,2025-07-28,Missing region,,USB-C Hub
+ORD-2208,2025-10-25,Missing region,,Cable Organizer
+ORD-3049,2025-02-05,Invalid quantity,South,Cable Organizer
+ORD-3138,2025-06-16,Invalid quantity,North,Gel Pen Set
+ORD-3221,2025-11-27,Invalid quantity,North,Monitor Stand
+ORD-3263,2025-12-09,Invalid quantity,North,USB-C Hub
+ORD-4057,2025-02-10,Invalid quantity,North,Desk Lamp
+ORD-4188,2025-09-21,Invalid quantity,North,USB-C Hub
